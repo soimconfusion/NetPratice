@@ -36,7 +36,7 @@ This opens the interface in your browser or open your browser and navigate to th
 ---
 ### Modes:
 
-* **Training mode** ->solve all 10 levels (1 → 10)
+* **Training mode** ->solve all 10 levels, in order (1 -> 10)
 * **Evaluation mode** -> 3 Random levels used during peer evaluation (also can be used to train for the evaluation)
 
 ---
