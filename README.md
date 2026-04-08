@@ -65,12 +65,12 @@ This opens the interface in your browser or open your browser of choice and navi
 
 ### Concepts studied
 
-* **TCP/IP addressing** How devices are identified ona network
-* **Subnet masks** Defining wich part of an IP ist the network vs the host
-* **Default gateways** Allowed hosts to send traffic outside of their local subnet
-* **Routing tables** Tell routers where to send the packets based on the given destination
-* **Routers and switches** Routers operate at Layer 3(IP) while switches operate on Layer 2 (MAC)
-* **OSI model** Framework for understandin network layes 
+* **TCP/IP addressing:** How devices are identified ona network
+* **Subnet masks:** Defining wich part of an IP ist the network vs the host
+* **Default gateways:** Allowed hosts to send traffic outside of their local subnet
+* **Routing tables:** Tell routers where to send the packets based on the given destination
+* **Routers and switches:** Routers operate at Layer 3(IP) while switches operate on Layer 2 (MAC)
+* **OSI model:** Framework for understandin network layes 
 
 ---
 
