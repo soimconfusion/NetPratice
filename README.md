@@ -31,7 +31,7 @@ The project consists of 10 progressively harder levels, each presenting a broken
    ./run.sh
    ```
 
-This opens the interface in your browser or open your browser and navigate to the address displayed in the terminal.
+This opens the interface in your browser or open your browser of choice and navigate to the address displayed in the terminal.
 
 ---
 ### Modes:
