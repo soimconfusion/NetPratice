@@ -1,21 +1,14 @@
-*This project has been created as part of the 42 curriculum by anferrei.*
+ *This project has been created as part of the 42 curriculum by anferrei.* 
 
 ---
 
 ## Description
 
-**NetPractice** is a project from the 42 curriculum focused on understanding the fundamentals of computer networking.
+**NetPractice** is a 42 curriculum project focused on understanding the fundamentals of computer networking through hands-on problem solving.
 
-Each level presents a misconfigured network diagram, and the objective is to fix it so that all devices can communicate properly.
+The project consists of 10 progressively harder levels, each presenting a broken network diagram. The task is to diagnose the misconfiguration and
 
-The goal is to solve network configuration problems by correctly assigning:
-
-* IP addresses
-* Subnet masks
-* Default gateways
-* Routing paths
-
----
+--- 
 
 ## Instructions
 
@@ -41,32 +34,30 @@ The goal is to solve network configuration problems by correctly assigning:
 This opens the interface in your browser or open your browser and navigate to the address displayed in the terminal.
 
 ---
-
 ### Modes:
 
-* **Training mode** → solve all levels (1 → 10)
-* **Evaluation mode** → random levels for peer evaluation
+* **Training mode** ->solve all 10 levels (1 → 10)
+* **Evaluation mode** -> 3 Random levels used during peer evaluation (also can be used to train for the evaluation)
 
 ---
 
 ### Each Level:
 
-Top of the interface:
+**Top of the interface:**
+* Objectives -> what the network must achieve
+* [Check again] -> validates your solution for configuration
+* [Get my config] -> exports your configuration (**rquires for submission**)
 
-* **Objectives** -> what must be achieved
-* [Check again] -> validates your solution
-* [Get my config] -> exports your configuration (**for submission**)
-
-Bottom right:
-
-* Logs showing packet flow and errors (IP, gateway, etc.)
+**Bottom right:**
+* Logs showing packet routing results and errors (wrong IP, unreachablegateway, etc.)
 
 ---
 
 ### Submission
 
-* Submit **10 configuration files (one per level)**
-* Place them **at the repository root**
+* Submit **10 configuration files (one per level)**, export using [Get my config]
+* Place all files **at the repository root**
+* Files names are the ones generated automatically by the interface + this README.md 
 
 ---
 
@@ -74,27 +65,27 @@ Bottom right:
 
 ### Concepts studied
 
-* TCP/IP addressing
-* Subnet masks
-* Default gateways
-* Routing tables
-* Routers and switches
-* OSI layers
+* **TCP/IP addressing** How devices are identified ona network
+* **Subnet masks** Defining wich part of an IP ist the network vs the host
+* **Default gateways** Allowed hosts to send traffic outside of their local subnet
+* **Routing tables** Tell routers where to send the packets based on the given destination
+* **Routers and switches** Routers operate at Layer 3(IP) while switches operate on Layer 2 (MAC)
+* **OSI model** Framework for understandin network layes 
 
 ---
 
 ### Learning materials
 
-"Subnet Mask - Explained" (**IP adress: Network ID + Host ID**, efficiency of subnetting, **CIDR** Notation)
+**Subnet Mask - Explained**: Network ID vs Host ID, subnetting efficiency, CIDR Notation
 * https://www.youtube.com/watch?v=s_Ntt6eTn94
 
-"Binary - ikili Sayı Sistemi," (Binary number system and logic, **conversion of binary to decimal system**)
+**Binary - ikili Sayı Sistem**: - Binary logic and binary to decimal conversion (essential for subnetting)
 * https://www.youtube.com/watch?v=1fTdar_GL9A
 
-"Routing Table Explained" (types of routes, **"Next Hop", LPM (Longest prefix match)**)
+**Routing Table Explained**: Types of routes, "Next Hop" concept, Longest prefix match (LPM)
 * https://www.youtube.com/watch?v=uKiM9-tGuc4
 
-Resume of concepts + Pratical guide on each level
+**42sp-cursus-netpractice**: Resume of concepts + practical walktrough of each level
 * https://github.com/caroldaniel/42sp-cursus-netpractice
 
 ---
@@ -104,5 +95,5 @@ Resume of concepts + Pratical guide on each level
 AI was used to:
 
 * clarify networking concepts (private IPS can't connect to Internet)
-* understand interface errors (rephrase the logs messages)
+* understand interface errors (rephrase the logs outputs)
 * improve the structure of this README
